@@ -22,9 +22,9 @@ Simply showcasing software quality tools for the exam as the source of truth abo
 Write a small section on something that your monitoring made you realize and fix.
 The way to quantify successful metrics gathering is if it gives you a grand realization.
 
-# Monitoring Insights: The Grand Realization
+## Monitoring Insights: The Grand Realization
 
-## Discovery: 100% Registration Failure Rate
+### Discovery: 100% Registration Failure Rate
 
 After implementing Prometheus metrics and Grafana dashboards, the monitoring immediately revealed a critical production issue that was completely invisible before.
 
